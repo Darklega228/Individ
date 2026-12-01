@@ -1,0 +1,64 @@
+body {
+    background: linear-gradient(180deg, #f3f2ff 0%, #eef1fc 100%);
+    min-height: 100vh;
+}
+
+.site-header {
+    background: linear-gradient(135deg, #2b2d8f 0%, #5632a8 55%, #7c3aed 100%);
+    box-shadow: 0 6px 20px rgba(59, 44, 150, 0.22);
+}
+
+.header-subtitle {
+    color: rgba(245, 243, 255, 0.85);
+}
+
+.lab-card {
+    border: 1px solid rgba(99, 102, 241, 0.14);
+    border-radius: 14px;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lab-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px rgba(76, 29, 149, 0.15);
+}
+
+.btn-indigo {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+    color: #ffffff;
+}
+
+.btn-indigo:hover,
+.btn-indigo:focus {
+    background-color: #4338ca;
+    border-color: #4338ca;
+    color: #ffffff;
+}
+
+.btn-violet {
+    background-color: #6d28d9;
+    border-color: #6d28d9;
+    color: #ffffff;
+}
+
+.btn-violet:hover,
+.btn-violet:focus {
+    background-color: #5b21b6;
+    border-color: #5b21b6;
+    color: #ffffff;
+}
+
+.btn-purple {
+    background-color: #7e22ce;
+    border-color: #7e22ce;
+    color: #ffffff;
+}
+
+.btn-purple:hover,
+.btn-purple:focus {
+    background-color: #6b21a8;
+    border-color: #6b21a8;
+    color: #ffffff;
+}
